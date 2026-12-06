@@ -1,0 +1,31 @@
+{
+  "item": {
+    "id": "com.jiuying.wanshangshi",
+    "restype": "quick_app",
+    "name": "腕上诗",
+    "description": "一日一诗 · 腕间慢读。\r\n\r\n3891 首唐诗宋词离线内置，不联网也能随时打开读一首。\r\n\r\n- 七档字号、四种字色、三种背景，缩放自由\r\n- 全屏沉浸阅读，长诗题自动走马灯\r\n- 注释、诗人彩蛋、答题模式\r\n- 按诗题首字 / 词牌 / 乐府查找，收藏夹离线可用\r\n- 每日固定彩蛋：诗人留言、冷知识、签文\r\n\r\n适配小米手环 10 Pro（Vela 快应用），装上即用",
+    "preview": [
+      "media/20261206123524_9.png",
+      "media/20261206124232_13.png",
+      "media/20261206124338_14.png",
+      "media/20261206124429_15.png"
+    ],
+    "icon": "media/logo200.png",
+    "cover": "media/cover.png",
+    "author": [
+      {
+        "name": "huaixi",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb10p": {
+      "version": "1.0.0",
+      "file_name": "downloads/P_1.0.0_3891.rpk",
+      "versionCode": 50
+    }
+  },
+  "ext": {}
+}
